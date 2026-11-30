@@ -7,14 +7,13 @@ cask "atac" do
   desc "Saf AppKit tabanlı, ultra düşük kaynak tüketimli macOS menü çubuğu pano yöneticisi"
   homepage "https://github.com/skyeso/atac-macos"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
+  depends_on arch: :arm64
 
   app "Ataç.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/Ataç.app"],
-                   sudo: false
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/Ataç.app"]
   end
 
   uninstall quit: "com.eso.atac"
