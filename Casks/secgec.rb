@@ -11,4 +11,16 @@ cask "secgec" do
   depends_on arch: :arm64
 
   app "Seçgeç.app"
+
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/Seçgeç.app"]
+  end
+
+  uninstall quit: "com.eso.secgec"
+
+  zap trash: [
+    "~/Library/Preferences/com.eso.secgec.plist",
+    "~/Library/Saved Application State/com.eso.secgec.savedState",
+    "~/Library/LaunchAgents/com.eso.secgec.plist",
+  ]
 end

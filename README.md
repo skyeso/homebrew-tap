@@ -1,6 +1,6 @@
 # skyeso/homebrew-tap
 
-**Ataç**, **Süpürgeç**, **Süzgeç** ve **Holymoly** macOS uygulamaları için resmi Homebrew Tap deposu.
+**Ataç**, **Süpürgeç**, **Süzgeç**, **Holymoly**, **Pilgeç**, **Uykugeç** ve **Seçgeç** macOS uygulamaları için resmi Homebrew Tap deposu.
 
 ## Uygulamalar ve Kurulum
 
@@ -50,4 +50,40 @@ brew tap skyeso/tap && brew install --cask skyeso/tap/holymoly
 - Kaldırma: `brew uninstall --cask holymoly`
 - Kaynak kod ve sürüm notları: [skyeso/holymoly](https://github.com/skyeso/holymoly)
 
-> Ataç ve Süpürgeç kurulumlarında Gatekeeper karantina bayrağı otomatik temizlenir ve uygulamalar doğrudan `/Applications` konumuna yerleştirilir.
+---
+
+### 5. Pilgeç — Pil ve Güç Tüketimi İzleyicisi
+
+```bash
+brew tap skyeso/tap && brew install --cask skyeso/tap/pilgec
+```
+
+- Güncelleme: `brew upgrade --cask pilgec`
+- Kaldırma: `brew uninstall --cask pilgec`
+- Kaynak kod ve sürüm notları: [skyeso/pilgec-macos](https://github.com/skyeso/pilgec-macos)
+
+---
+
+### 6. Uykugeç — Menü Çubuğu Uyku Engelleyici
+
+```bash
+brew tap skyeso/tap && brew install --cask skyeso/tap/uykugec
+```
+
+- Güncelleme: `brew upgrade --cask uykugec`
+- Kaldırma: `brew uninstall --cask uykugec`
+- Kaynak kod ve sürüm notları: [skyeso/uykugec-macos](https://github.com/skyeso/uykugec-macos)
+
+---
+
+### 7. Seçgeç — Metin Seçim Araç Çubuğu
+
+```bash
+brew tap skyeso/tap && brew install --cask skyeso/tap/secgec
+```
+
+- Güncelleme: `brew upgrade --cask secgec`
+- Kaldırma: `brew uninstall --cask secgec`
+- Kaynak kod ve sürüm notları: [skyeso/secgec-macos](https://github.com/skyeso/secgec-macos)
+
+> Ataç, Süpürgeç, Pilgeç ve Seçgeç kurulumlarında Gatekeeper karantina bayrağı otomatik temizlenir ve uygulamalar doğrudan `/Applications` konumuna yerleştirilir.
