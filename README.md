@@ -2,6 +2,8 @@
 
 **Ataç**, **Süpürgeç**, **Süzgeç**, **Holymoly**, **Pilgeç**, **Uykugeç** ve **Seçgeç** macOS uygulamaları için resmi Homebrew Tap deposu.
 
+> **Not:** Yeni Homebrew sürümlerinde resmi olmayan tap'ler varsayılan olarak güvenilmez sayılır. Kurulumda `Refusing to load cask ... from untrusted tap` hatası alırsanız bir kez `brew trust skyeso/tap` çalıştırıp kurulumu tekrarlayın.
+
 ## Uygulamalar ve Kurulum
 
 ### 1. Ataç — Ultra Hafif Pano (Clipboard) Yöneticisi
