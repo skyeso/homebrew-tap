@@ -1,6 +1,6 @@
 cask "ortgec" do
   version "0.1"
-  sha256 "1461c9aade8de7e5dda0890ea726e6ffd29d8f54c1db808b22ff3c97e53b467a"
+  sha256 "340896ef1670d50f3f97a4b1c989e2aada924fb3b27ef35b82d0819950362d1f"
 
   url "https://github.com/skyeso/ortgec-macos/releases/download/v#{version}/Ortgec-#{version}.zip"
   name "Örtgeç"
