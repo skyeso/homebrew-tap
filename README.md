@@ -1,6 +1,6 @@
 # skyeso/homebrew-tap
 
-**Ataç**, **Süpürgeç**, **Süzgeç**, **Holymoly**, **Pilgeç**, **Uykugeç** ve **Seçgeç** macOS uygulamaları için resmi Homebrew Tap deposu.
+**Ataç**, **Süpürgeç**, **Süzgeç**, **Holymoly**, **Pilgeç**, **Uykugeç**, **Seçgeç**, **Örtgeç** ve **Kilitgeç** macOS uygulamaları için resmi Homebrew Tap deposu.
 
 > **Not:** Yeni Homebrew sürümlerinde resmi olmayan tap'ler varsayılan olarak güvenilmez sayılır. Kurulumda `Refusing to load cask ... from untrusted tap` hatası alırsanız bir kez `brew trust skyeso/tap` çalıştırıp kurulumu tekrarlayın.
 
@@ -88,4 +88,28 @@ brew tap skyeso/tap && brew install --cask skyeso/tap/secgec
 - Kaldırma: `brew uninstall --cask secgec`
 - Kaynak kod ve sürüm notları: [skyeso/secgec-macos](https://github.com/skyeso/secgec-macos)
 
-> Ataç, Süpürgeç, Pilgeç ve Seçgeç kurulumlarında Gatekeeper karantina bayrağı otomatik temizlenir ve uygulamalar doğrudan `/Applications` konumuna yerleştirilir.
+---
+
+### 8. Örtgeç — Çentik (Notch) ve Ekran Köşesi Gizleyici
+
+```bash
+brew tap skyeso/tap && brew install --cask skyeso/tap/ortgec
+```
+
+- Güncelleme: `brew upgrade --cask ortgec`
+- Kaldırma: `brew uninstall --cask ortgec`
+- Kaynak kod ve sürüm notları: [skyeso/ortgec-macos](https://github.com/skyeso/ortgec-macos)
+
+---
+
+### 9. Kilitgeç — Menü Çubuğu Klavye Kilitleyici
+
+```bash
+brew tap skyeso/tap && brew install --cask skyeso/tap/kilitgec
+```
+
+- Güncelleme: `brew upgrade --cask kilitgec`
+- Kaldırma: `brew uninstall --cask kilitgec`
+- Kaynak kod ve sürüm notları: [skyeso/kilitgec-macos](https://github.com/skyeso/kilitgec-macos)
+
+> Ataç, Süpürgeç, Pilgeç, Seçgeç ve Örtgeç kurulumlarında Gatekeeper karantina bayrağı otomatik temizlenir ve uygulamalar doğrudan `/Applications` konumuna yerleştirilir.
