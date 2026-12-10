@@ -1,6 +1,6 @@
 # skyeso/homebrew-tap
 
-**Ataç**, **Süpürgeç**, **Süzgeç**, **Holymoly**, **Pilgeç**, **Uykugeç**, **Seçgeç**, **Örtgeç**, **Kilitgeç** ve **Kazıgeç** macOS uygulamaları için resmi Homebrew Tap deposu.
+**Ataç**, **Süpürgeç**, **Süzgeç**, **Holymoly**, **Pilgeç**, **Uykugeç**, **Seçgeç**, **Örtgeç**, **Kilitgeç**, **Kazıgeç** ve **Portgeç** macOS uygulamaları için resmi Homebrew Tap deposu.
 
 > **Not:** Yeni Homebrew sürümlerinde resmi olmayan tap'ler varsayılan olarak güvenilmez sayılır. Kurulumda `Refusing to load cask ... from untrusted tap` hatası alırsanız bir kez `brew trust skyeso/tap` çalıştırıp kurulumu tekrarlayın.
 
@@ -124,4 +124,16 @@ brew tap skyeso/tap && brew install --cask skyeso/tap/kazigec
 - Kaldırma: `brew uninstall --cask kazigec`
 - Kaynak kod ve sürüm notları: [skyeso/kazigec-macos](https://github.com/skyeso/kazigec-macos)
 
-> Ataç, Süpürgeç, Pilgeç, Seçgeç, Örtgeç ve Kazıgeç kurulumlarında Gatekeeper karantina bayrağı otomatik temizlenir ve uygulamalar doğrudan `/Applications` konumuna yerleştirilir.
+---
+
+### 11. Portgeç — Port ve Ağ Bağlantısı Yöneticisi
+
+```bash
+brew tap skyeso/tap && brew install --cask skyeso/tap/portgec
+```
+
+- Güncelleme: `brew upgrade --cask portgec`
+- Kaldırma: `brew uninstall --cask portgec`
+- Kaynak kod ve sürüm notları: [skyeso/portgec-macos](https://github.com/skyeso/portgec-macos)
+
+> Ataç, Süpürgeç, Pilgeç, Seçgeç, Örtgeç, Kazıgeç ve Portgeç kurulumlarında Gatekeeper karantina bayrağı otomatik temizlenir ve uygulamalar doğrudan `/Applications` konumuna yerleştirilir.
