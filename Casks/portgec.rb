@@ -7,13 +7,12 @@ cask "portgec" do
   desc "Saf AppKit tabanlı macOS port ve ağ bağlantısı yöneticisi"
   homepage "https://github.com/skyeso/portgec-macos"
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "Portgeç.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/Portgeç.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/Portgeç.app"]
   end
 
   uninstall quit: "com.skyeso.portgec"
