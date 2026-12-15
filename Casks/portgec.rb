@@ -1,18 +1,18 @@
 cask "portgec" do
-  version "0.2"
-  sha256 "236c996c836ca1c468ae884512130ab749de4a77a94a08e6cfd0e8c68662b21e"
+  version "1.0.0"
+  sha256 "d3bf4803aa76d23daa01a4fce4aae4dbb16132ebe3e5815166eb205d2b928ce3"
 
-  url "https://github.com/skyeso/portgec-macos/releases/download/v#{version}/Portgec-#{version}.zip"
+  url "https://github.com/skyeso/portgec-macos/releases/download/v#{version}/Portgec-v#{version}.zip"
   name "Portgeç"
-  desc "Saf AppKit tabanlı macOS port ve ağ bağlantısı yöneticisi"
+  desc "IOKit & DiskArbitration tabanlı sıfır yüklü harici disk ve USB/Thunderbolt menü çubuğu aracı"
   homepage "https://github.com/skyeso/portgec-macos"
 
-  depends_on macos: :monterey
+  depends_on macos: ">= :ventura"
 
   app "Portgeç.app"
 
-  postflight_steps do
-    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/Portgeç.app"]
+  postflight do
+    system_command "/usr/bin/xattr", args: ["-cr", "#{appdir}/Portgeç.app"]
   end
 
   uninstall quit: "com.skyeso.portgec"
