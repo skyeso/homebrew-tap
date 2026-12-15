@@ -1,6 +1,6 @@
 cask "rafgec" do
-  version "1.0.0"
-  sha256 "9c1377565761f0036c08eaab3eddca4b7defb507b708d768e20fcf8ef55db6b5"
+  version "1.0.1"
+  sha256 "28a2498b9b7b108fab17f35ccebec4962671b19bca7981337910dc430ff3b253"
 
   url "https://github.com/skyeso/rafgec-macos/releases/download/v#{version}/Rafgec-v#{version}.zip"
   name "Rafgeç"
