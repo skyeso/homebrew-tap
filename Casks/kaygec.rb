@@ -1,6 +1,6 @@
 cask "kaygec" do
-  version "1.0.0"
-  sha256 "dccc676c756175b47cdc916dde30a71c1154fa395f64ba01ebd90c027c8cf047"
+  version "1.0.1"
+  sha256 "dcb7ae7cef876e89fe6a23aca9aae82d1c20291032456804d68d319fd52e8811"
 
   url "https://github.com/skyeso/kaygec-macos/releases/download/v#{version}/Kaygec-v#{version}.zip"
   name "Kaygeç"

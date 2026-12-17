@@ -1,6 +1,6 @@
 cask "carkgec" do
-  version "1.0.0"
-  sha256 "20cb6718e2330ec0ed4db03b6a4a3e169508e8c41555d7823f034e3ee524cdd1"
+  version "1.0.1"
+  sha256 "287cb735dc0de1c78679c9c82ab881044fd35e6a5ef12f97130da6a069fd53aa"
 
   url "https://github.com/skyeso/carkgec-macos/releases/download/v#{version}/Carkgec-v#{version}.zip"
   name "Çarkgeç"
