@@ -1,6 +1,6 @@
 cask "kazigec" do
-  version "0.3.1"
-  sha256 "5906da8c4a9190c85615b834a9c7ceb02b5d62191d2365eb0c193a99a774749d"
+  version "0.3.4"
+  sha256 "e9cc7b1cf927e3650c33c14299640d7347d1ed38641c252cbfce62eafa152056"
 
   url "https://github.com/skyeso/kazigec-macos/releases/download/v#{version}/Kazigec-#{version}.zip"
   name "Kazıgeç"
