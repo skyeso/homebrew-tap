@@ -9,7 +9,7 @@ cask "pdfgec" do
 
   app "PDFgec.app"
 
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-cr", "#{appdir}/PDFgec.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/PDFgec.app"]
   end
 end

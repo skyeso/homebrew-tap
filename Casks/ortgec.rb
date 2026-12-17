@@ -7,13 +7,12 @@ cask "ortgec" do
   desc "Saf AppKit tabanlı, ultra düşük kaynak tüketimli macOS çentik ve ekran köşesi gizleyici"
   homepage "https://github.com/skyeso/ortgec-macos"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Örtgeç.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/Örtgeç.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/Örtgeç.app"]
   end
 
   uninstall quit: "com.skyeso.ortgec"

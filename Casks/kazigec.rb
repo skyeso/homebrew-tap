@@ -7,13 +7,12 @@ cask "kazigec" do
   desc "Saf AppKit tabanlı macOS uygulama kökten kaldırıcı"
   homepage "https://github.com/skyeso/kazigec-macos"
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "Kazıgeç.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/Kazıgeç.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/Kazıgeç.app"]
   end
 
   uninstall quit: "com.skyeso.kazigec"

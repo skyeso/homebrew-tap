@@ -9,7 +9,7 @@ cask "carkgec" do
 
   app "Carkgec.app"
 
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-cr", "#{appdir}/Carkgec.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/Carkgec.app"]
   end
 end

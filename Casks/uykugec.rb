@@ -7,7 +7,7 @@ cask "uykugec" do
   desc "Saf Swift, AppKit ve IOKit tabanlı ultra hafif menü çubuğu uyku engelleyici"
   homepage "https://github.com/skyeso/uykugec-macos"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Uykugeç.app"
 end

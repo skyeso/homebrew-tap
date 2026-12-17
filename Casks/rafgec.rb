@@ -9,7 +9,7 @@ cask "rafgec" do
 
   app "Rafgec.app"
 
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-cr", "#{appdir}/Rafgec.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/Rafgec.app"]
   end
 end
