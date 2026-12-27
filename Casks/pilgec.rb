@@ -1,6 +1,6 @@
 cask "pilgec" do
-  version "1.1.0"
-  sha256 "7a38f697e20adfc28ca0d7dff9747acca90f806e818e4df715b5958bd16565bf"
+  version "1.1.1"
+  sha256 "414463d98a2ca5417201cada06be15cd71c43dd02a63691386973a7e6f65cc4a"
 
   url "https://github.com/skyeso/pilgec-macos/releases/download/v#{version}/pilgec-v#{version}.zip"
   name "Pilgeç"
