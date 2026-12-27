@@ -1,8 +1,8 @@
 cask "supurgec" do
-  version "0.6.2-alpha"
-  sha256 "4fc8d4c3c76447bf0d503b683fba509fe3234fcd14c820dec886f0f008fd376e"
+  version "0.6.3-alpha"
+  sha256 "8ac08492ebf667849f94f14c4ab0f9728eaf5c17769dce3da0a53318f5b18122"
 
-  url "https://github.com/skyeso/supurgec-macos/releases/download/v#{version}/Supurgec-v#{version}-macOS.dmg"
+  url "https://github.com/skyeso/supurgec-macos/releases/download/v#{version}/Supurgec-v#{version}-macOS.zip"
   name "Süpürgeç"
   desc "Yerel macOS temizlik, bakım, optimizasyon ve menü çubuğu sistem izleme uygulaması"
   homepage "https://github.com/skyeso/supurgec-macos"
