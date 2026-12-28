@@ -1,6 +1,6 @@
 # skyeso/homebrew-tap
 
-**Ataç**, **Süpürgeç**, **Süzgeç**, **Holymoly**, **Pilgeç**, **Uykugeç**, **Seçgeç**, **Örtgeç**, **Kilitgeç**, **Kazıgeç** ve **Portgeç** macOS uygulamaları için resmi Homebrew Tap deposu.
+**Ataç**, **Süpürgeç**, **Süzgeç**, **Holymoly**, **Pilgeç**, **Uykugeç**, **Seçgeç**, **Örtgeç**, **Kilitgeç**, **Kazıgeç**, **Portgeç** ve **Tıklageç** macOS uygulamaları için resmi Homebrew Tap deposu.
 
 > **Not:** Yeni Homebrew sürümlerinde resmi olmayan tap'ler varsayılan olarak güvenilmez sayılır. Kurulumda `Refusing to load cask ... from untrusted tap` hatası alırsanız bir kez `brew trust skyeso/tap` çalıştırıp kurulumu tekrarlayın.
 
@@ -137,3 +137,15 @@ brew tap skyeso/tap && brew install --cask skyeso/tap/portgec
 - Kaynak kod ve sürüm notları: [skyeso/portgec-macos](https://github.com/skyeso/portgec-macos)
 
 > Ataç, Süpürgeç, Pilgeç, Seçgeç, Örtgeç, Kazıgeç ve Portgeç kurulumlarında Gatekeeper karantina bayrağı otomatik temizlenir ve uygulamalar doğrudan `/Applications` konumuna yerleştirilir.
+
+---
+
+### 12. Tıklageç — Finder sağ tık menüsü
+
+```bash
+brew tap skyeso/tap && brew install --cask skyeso/tap/tiklagec
+```
+
+Apple Silicon ve macOS 13 veya üzeri gerekir. Tıklageç’te **Eklentileri Yönet** düğmesiyle Finder eklentisini etkinleştirin. Ad-hoc imzalı bu sürüm için macOS ilk açılışta ek onay isteyebilir.
+
+[Kaynak kod ve sürümler](https://github.com/skyeso/tiklagec-macos)
