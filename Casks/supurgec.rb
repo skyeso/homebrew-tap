@@ -1,6 +1,6 @@
 cask "supurgec" do
-  version "0.6.3-alpha"
-  sha256 "8ac08492ebf667849f94f14c4ab0f9728eaf5c17769dce3da0a53318f5b18122"
+  version "0.6.4-alpha"
+  sha256 "8407fa57dc1a9dc230bc2724ec920693e8a51bd0b55846b5c150f9e8d8dc5492"
 
   url "https://github.com/skyeso/supurgec-macos/releases/download/v#{version}/Supurgec-v#{version}-macOS.zip"
   name "Süpürgeç"
