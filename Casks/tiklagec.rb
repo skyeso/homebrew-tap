@@ -8,7 +8,7 @@ cask "tiklagec" do
   homepage "https://github.com/skyeso/tiklagec-macos"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Tiklagec.app"
 

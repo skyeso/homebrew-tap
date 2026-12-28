@@ -146,6 +146,8 @@ brew tap skyeso/tap && brew install --cask skyeso/tap/portgec
 brew tap skyeso/tap && brew install --cask skyeso/tap/tiklagec
 ```
 
+Homebrew güven onayı isterse yalnızca bu cask için `brew trust --cask skyeso/tap/tiklagec` çalıştırıp kurulumu tekrarlayın.
+
 Apple Silicon ve macOS 13 veya üzeri gerekir. Tıklageç’te **Eklentileri Yönet** düğmesiyle Finder eklentisini etkinleştirin. Ad-hoc imzalı bu sürüm için macOS ilk açılışta ek onay isteyebilir.
 
 [Kaynak kod ve sürümler](https://github.com/skyeso/tiklagec-macos)
