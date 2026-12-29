@@ -160,6 +160,10 @@ Apple Silicon ve macOS 13 veya üzeri gerekir. Tıklageç’te **Eklentileri Yö
 brew tap skyeso/tap && brew install --cask skyeso/tap/simgec
 ```
 
+Homebrew ile kurulu sürümü güncellemek için `brew upgrade --cask skyeso/tap/simgec` çalıştırın.
+
+**1.2** sürümünde “Oturum açınca yeniden uygula” seçeneğiyle menü çubuğu hazır olduğunda tercihinizi otomatik olarak uygulayabilirsiniz. Bu seçenek varsayılan olarak kapalıdır.
+
 Apple Silicon ve macOS 27.3 veya üzeri gerekir. Simgeç yalnızca sistem denetimi simgesini hedefler. Simgeyi gizlediğinizde yeni uygulamaların denetim uyarısı da görünmez. Eski ayara dönmek için kaldırmadan önce **Geri al** düğmesini kullanın.
 
 [Kaynak kod ve sürümler](https://github.com/skyeso/simgec-macos)

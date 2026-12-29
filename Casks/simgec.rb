@@ -1,6 +1,6 @@
 cask "simgec" do
-  version "1.0"
-  sha256 "ebf6d222cde3142812fe5316b53702fb03803efcb42d19edbdab50e72a2be7e4"
+  version "1.2"
+  sha256 "6f286cbc8d50e59205200d059cf8d8b35f03a77f6e0cf7915a9bebe2d2a440b4"
 
   url "https://github.com/skyeso/simgec-macos/releases/download/v#{version}/Simgec-v#{version}.zip"
   name "Simgeç"
@@ -16,6 +16,7 @@ cask "simgec" do
 
   caveats <<~EOS
     Simgeç için macOS 27.3 veya üzeri gerekir. Bu sürüm ad hoc imzalıdır.
+    “Oturum açınca yeniden uygula” seçeneği varsayılan olarak kapalıdır.
     Simgeyi gizlediğinizde yeni uygulamaların denetim uyarısı da görünmez.
     Önceki tercihe dönmek için kaldırmadan önce Simgeç’te “Geri al”ı seçin.
   EOS
