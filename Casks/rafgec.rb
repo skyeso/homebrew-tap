@@ -7,7 +7,7 @@ cask "rafgec" do
   desc "Menü çubuğunda dosya, klasör ve görseller için kalıcı raf"
   homepage "https://github.com/skyeso/rafgec-macos"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
   depends_on arch: :arm64
 
   app "Rafgec.app"
