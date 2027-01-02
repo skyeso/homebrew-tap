@@ -1,6 +1,6 @@
 # skyeso/homebrew-tap
 
-**Ataç**, **Süpürgeç**, **Süzgeç**, **Holymoly**, **Pilgeç**, **Uykugeç**, **Seçgeç**, **Örtgeç**, **Kilitgeç**, **Kazıgeç**, **Portgeç**, **Tıklageç** ve **Simgeç** macOS uygulamaları için resmi Homebrew Tap deposu.
+**Ataç**, **Süpürgeç**, **Süzgeç**, **Holymoly**, **Pilgeç**, **Uykugeç**, **Seçgeç**, **Örtgeç**, **Kilitgeç**, **Kazıgeç**, **Portgeç**, **Tıklageç**, **Simgeç** ve **Rafgeç** macOS uygulamaları için resmi Homebrew Tap deposu.
 
 > **Not:** Yeni Homebrew sürümlerinde resmi olmayan tap'ler varsayılan olarak güvenilmez sayılır. Kurulumda `Refusing to load cask ... from untrusted tap` hatası alırsanız bir kez `brew trust skyeso/tap` çalıştırıp kurulumu tekrarlayın.
 
@@ -167,3 +167,17 @@ Homebrew ile kurulu sürümü güncellemek için `brew upgrade --cask skyeso/tap
 Apple Silicon ve macOS 27.3 veya üzeri gerekir. Simgeç yalnızca sistem denetimi simgesini hedefler. Simgeyi gizlediğinizde yeni uygulamaların denetim uyarısı da görünmez. Eski ayara dönmek için kaldırmadan önce **Geri al** düğmesini kullanın.
 
 [Kaynak kod ve sürümler](https://github.com/skyeso/simgec-macos)
+
+---
+
+### 14. Rafgeç — Menü çubuğunda kalıcı dosya rafı
+
+```bash
+brew tap skyeso/tap && brew install --cask skyeso/tap/rafgec
+```
+
+Dosya, klasör ve görselleri menü çubuğundaki rafa sürükleyin. Uygulamayı kapatsanız veya Mac’i yeniden başlatsanız bile öğeler aynı sırayla geri gelir.
+
+Güncellemek için `brew upgrade --cask skyeso/tap/rafgec` çalıştırın. Apple Silicon ve macOS 13 veya üzeri gerekir.
+
+[Kaynak kod ve sürümler](https://github.com/skyeso/rafgec-macos)
